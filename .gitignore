@@ -1,0 +1,8 @@
+target/
+**/node_modules/
+apps/desktop/dist/index.source.html
+test-data/
+*.img
+*.log
+.DS_Store
+Thumbs.db

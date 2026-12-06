@@ -1,0 +1,13 @@
+[package]
+name = "dr_wasmcheck"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Cross-target self-check runner for the DATARESCUE engines (runs the same assertions as core/tests/engines.rs)."
+
+[[bin]]
+name = "dr_wasmcheck"
+path = "src/main.rs"
+
+[dependencies]
+datarescue_core = { path = "../../core" }

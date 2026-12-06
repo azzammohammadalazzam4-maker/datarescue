@@ -1,0 +1,13 @@
+[package]
+name = "datarescue"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "DATARESCUE command-line interface"
+
+[[bin]]
+name = "datarescue"
+path = "src/main.rs"
+
+[dependencies]
+datarescue_core = { path = "../../core" }

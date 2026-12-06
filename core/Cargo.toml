@@ -1,0 +1,14 @@
+[package]
+name = "datarescue_core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "DATARESCUE core engines: storage, filesystem, recovery, reconstruction, integrity, backup, forensics."
+
+[lib]
+name = "datarescue_core"
+path = "src/lib.rs"
+
+[dependencies]
+# Intentionally zero third-party dependencies: the platform must build and run
+# fully offline. All primitives (SHA-256, CRC32, JSON, CLI parsing) are in-tree.
