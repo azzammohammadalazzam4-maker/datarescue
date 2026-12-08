@@ -6,7 +6,7 @@ resolver = "2"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-authors = ["DATARESCUE Engineering"]
+authors = ["محمد حسام العزام (Muhammad Husam Al-Azzam)"]
 
 [profile.release]
 opt-level = 3
