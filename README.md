@@ -48,6 +48,12 @@ ReFS, HFS+, BitLocker/LUKS decryption, physical hardware repair, MP4 index
 regeneration, deflate decompression inside ZIP salvage, and Tauri packaging
 (see `documentation/LIMITATIONS.md`).
 
+## Author
+
+Built and maintained by **محمد حسام العزام (Muhammad Husam Al-Azzam)** — PSHE Studio.
+
+Released under the MIT License (see [LICENSE](LICENSE)).
+
 ## Requirements
 
 - **Rust** 1.75+ (`rustup`), MSVC or GNU toolchain on Windows.
